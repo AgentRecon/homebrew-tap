@@ -15,13 +15,9 @@ class Recon < Formula
   end
 
   on_linux do
-    if Hardware::CPU.arm?
-      url "https://github.com/AgentRecon/agentrecon/releases/download/v2.0.0/recon-v2.0.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 ""
-    else
-      url "https://github.com/AgentRecon/agentrecon/releases/download/v2.0.0/recon-v2.0.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "325cb319aef21425a0330ed57d6bf8ddaf9c90ade7669c4ee54cd85f3b1df273"
-    end
+    # Only x86_64 Linux is built (no aarch64-unknown-linux-gnu target).
+    url "https://github.com/AgentRecon/agentrecon/releases/download/v2.0.0/recon-v2.0.0-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "325cb319aef21425a0330ed57d6bf8ddaf9c90ade7669c4ee54cd85f3b1df273"
   end
 
   def install
