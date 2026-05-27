@@ -2,22 +2,22 @@ class Recon < Formula
   desc "Code intelligence engine for AI coding assistants"
   homepage "https://agentrecon.dev"
   license "LicenseRef-Proprietary"
-  version "2.0.0"
+  version "2.0.1"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/AgentRecon/agentrecon/releases/download/v2.0.0/recon-v2.0.0-aarch64-apple-darwin.tar.gz"
-      sha256 "9f3e8b5729266edf97941f77c12d7fea5480bb72593ea636a01c2469c91eda76"
+      url "https://github.com/AgentRecon/agentrecon/releases/download/v2.0.1/recon-v2.0.1-aarch64-apple-darwin.tar.gz"
+      sha256 "e7a1f087d26b89196372bd1198471ed82e5572de97f0fc43533a32c28a339f6a"
     else
-      url "https://github.com/AgentRecon/agentrecon/releases/download/v2.0.0/recon-v2.0.0-x86_64-apple-darwin.tar.gz"
-      sha256 "17c6f6cb89648f6d1d3cc47b689504a4f5299756a4bd27bc228a6c1749d05998"
+      url "https://github.com/AgentRecon/agentrecon/releases/download/v2.0.1/recon-v2.0.1-x86_64-apple-darwin.tar.gz"
+      sha256 "70a87e63fb4610eb8efe1e79d7b5471147be497b82fbb9b77c22335f0a1db57b"
     end
   end
 
   on_linux do
     # Only x86_64 Linux is built (no aarch64-unknown-linux-gnu target).
-    url "https://github.com/AgentRecon/agentrecon/releases/download/v2.0.0/recon-v2.0.0-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "325cb319aef21425a0330ed57d6bf8ddaf9c90ade7669c4ee54cd85f3b1df273"
+    url "https://github.com/AgentRecon/agentrecon/releases/download/v2.0.1/recon-v2.0.1-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "35bb4fae83ac2d39a4c4c4369a4789a8ce639af55f2ae252d304f44c4b95c91e"
   end
 
   def install
